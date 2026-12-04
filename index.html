@@ -1009,127 +1009,6 @@ nav.scrolled{
 }
 .svc-desc{font-size:.82rem;color:rgba(255,255,255,.65);line-height:1.7}
 
-/* ── BRANDYGEN AGENCY BANNER ───────────────── */
-.brandygen-banner{
-  background:var(--black);
-  display:flex;align-items:center;justify-content:space-between;
-  gap:40px;
-  padding:36px 48px;
-  box-sizing:border-box;
-  position:relative;
-  max-width:1100px;
-  margin:48px auto 0;
-  overflow:hidden;
-  border-radius:20px;
-  box-shadow:0 20px 60px rgba(0,0,0,.35), 0 4px 16px rgba(0,0,0,.2);
-}
-.brandygen-banner.visible{opacity:1;transform:none}
-.brandygen-banner::before{
-  content:'';position:absolute;inset:0;
-  background:radial-gradient(ellipse 50% 120% at 15% 50%, rgba(249,94,10,.12) 0%, transparent 65%);
-  pointer-events:none;
-}
-.brandygen-left{
-  display:flex;align-items:center;gap:32px;
-  position:relative;z-index:1;
-}
-/* Logo with glow effect */
-.brandygen-logo-wrap{
-  position:relative;
-  flex-shrink:0;
-}
-.brandygen-logo-img{
-  height:42px;width:auto;
-  position:relative;z-index:1;
-  filter:none;
-  transition:filter .4s ease;
-}
-.brandygen-logo-wrap:hover .brandygen-logo-img{
-  filter:drop-shadow(0 0 14px rgba(249,94,10,.85)) drop-shadow(0 0 36px rgba(122,10,30,.5)) drop-shadow(0 0 60px rgba(249,94,10,.2));
-}
-.brandygen-divider{
-  width:1px;height:42px;
-  background:rgba(255,255,255,.1);
-  flex-shrink:0;
-}
-.brandygen-meta{}
-.brandygen-role{
-  font-family:var(--font-cond);font-size:.6rem;font-weight:700;
-  letter-spacing:.28em;text-transform:uppercase;
-  color:var(--red);margin-bottom:5px;
-  display:flex;align-items:center;gap:8px;
-}
-.brandygen-role::before{
-  content:'';width:5px;height:5px;border-radius:50%;background:var(--red);
-  animation:bgyPulse 2s ease-in-out infinite;
-}
-@keyframes bgyPulse{
-  0%,100%{opacity:1;transform:scale(1)}
-  50%{opacity:.35;transform:scale(.65)}
-}
-.brandygen-name{
-  font-family:var(--font-cond);font-size:1.1rem;font-weight:900;
-  letter-spacing:.06em;text-transform:uppercase;color:var(--white);
-  line-height:1;
-}
-.brandygen-name span{color:var(--red)}
-
-/* Agency link button */
-.brandygen-link{
-  display:inline-flex;align-items:center;gap:10px;
-  font-family:var(--font-cond);font-size:.65rem;font-weight:700;
-  letter-spacing:.18em;text-transform:uppercase;
-  color:var(--red);text-decoration:none;
-  border:1px solid rgba(249,94,10,.35);
-  padding:7px 16px;
-  margin-top:10px;
-  transition:background .25s,border-color .25s,gap .3s,color .25s;
-  width:fit-content;
-}
-.brandygen-link:hover{
-  background:rgba(249,94,10,.12);
-  border-color:var(--red);
-  gap:16px;
-  color:var(--white);
-}
-.brandygen-link svg{
-  width:12px;height:12px;stroke:currentColor;fill:none;
-  stroke-width:2;stroke-linecap:round;stroke-linejoin:round;
-  transition:transform .3s cubic-bezier(.22,1,.36,1);
-}
-.brandygen-link:hover svg{transform:translateX(3px)}
-
-.brandygen-right{
-  display:flex;align-items:center;gap:40px;
-  position:relative;z-index:1;
-}
-.brandygen-stat{text-align:center;flex-shrink:0}
-.brandygen-stat-num{
-  font-family:var(--font-cond);font-size:1.9rem;font-weight:900;
-  color:var(--white);line-height:1;letter-spacing:-.02em;
-}
-.brandygen-stat-num span{color:var(--red)}
-.brandygen-stat-label{
-  font-family:var(--font-cond);font-size:.56rem;font-weight:700;
-  letter-spacing:.2em;text-transform:uppercase;
-  color:rgba(255,255,255,.3);margin-top:4px;
-}
-.brandygen-tagline{
-  max-width:240px;
-  font-family:var(--font-serif);font-style:italic;
-  font-size:.85rem;line-height:1.65;
-  color:rgba(255,255,255,.4);
-  border-left:1px solid rgba(255,255,255,.08);
-  padding-left:28px;
-}
-@media(max-width:1024px){
-  .brandygen-tagline{display:none}
-}
-@media(max-width:768px){
-  .brandygen-banner{flex-direction:column;align-items:flex-start;gap:24px;padding:28px 24px}
-  .brandygen-right{gap:24px}
-}
-
 /* ── PORTFOLIO FAN CAROUSEL ─────────────────── */
 #portfolio{
   background:var(--black);
@@ -1651,8 +1530,6 @@ nav.scrolled{
   .services-grid{grid-template-columns:1fr 1fr}
   .services-top{flex-direction:column;align-items:flex-start;gap:16px}
   .services-intro-text{text-align:left;max-width:100%}
-  .brandygen-banner{max-width:100%;margin:32px 0 0;padding:28px 28px;border-radius:14px}
-  .brandygen-tagline{display:none}
   /* Portfolio two-col → single col */
   .port-layout{grid-template-columns:1fr;gap:0}
   .port-left{padding-right:0;padding:40px 36px 0}
@@ -2314,12 +2191,6 @@ nav.scrolled{
 .svc-icon { margin-bottom: 10px; }
 .svc-title { font-size: .88rem; margin-bottom: 8px; }
 .svc-desc { font-size: .75rem; line-height: 1.6; }
-.brandygen-banner {
-  margin: 0 auto;
-  padding: 22px 36px;
-}
-.brandygen-stat-num { font-size: 1.5rem; }
-.brandygen-logo-img { height: 34px; }
 
 /* ── 3. TESTIMONIALS — full 100vh ── */
 #testimonials {
@@ -2623,9 +2494,6 @@ footer {
   .services-heading { font-size: clamp(1.8rem, 9vw, 2.8rem); }
   .services-top { margin-bottom: 40px; flex-direction: column; align-items: flex-start; gap: 14px; }
   .svc-card { padding: 24px 18px; }
-  .brandygen-banner { flex-direction: column; align-items: flex-start; gap: 20px; padding: 22px 18px; border-radius: 12px; }
-  .brandygen-right { gap: 20px; flex-wrap: wrap; }
-  .brandygen-tagline { display: none; }
 
   /* About */
   .about-left { padding: calc(64px + 16px) 20px 36px; }
@@ -2723,7 +2591,6 @@ footer {
   .skills-right { padding: 24px 16px 44px; }
   .resume-left, .resume-right { padding: 40px 16px; }
   #services { padding: 44px 16px; }
-  .brandygen-banner { padding: 18px 14px; }
   #portfolio { padding: calc(56px + 12px) 16px 36px; }
   .fan-stage { height: 300px; }
   .fan-card { width: 160px; height: 230px; }
@@ -2731,6 +2598,17 @@ footer {
   .faq-right { padding: 40px 16px; }
   .contact-left, .contact-right { padding: 36px 16px; }
   footer { padding: 16px; }
+}
+
+/* Compact career layout (CV update) */
+@media(min-width:901px){
+  .resume-left .job{margin-bottom:14px}
+  .resume-left .job-desc{font-size:.74rem;line-height:1.5}
+  .resume-left .resume-label,.resume-right .resume-label{margin-bottom:16px}
+  .resume-right .edu-item{margin-bottom:12px;padding-bottom:12px}
+  .resume-right .edu-year{font-size:2.1rem;margin-bottom:4px}
+  .resume-right .cert-row{margin-top:14px}
+  .resume-left,.resume-right{padding-top:calc(56px + 16px);padding-bottom:20px}
 }
 </style>
 </head>
@@ -2748,7 +2626,7 @@ footer {
     <span class="pre-letter red" style="animation-delay:.38s">.</span>
   </div>
   <div class="pre-bar"></div>
-  <div class="pre-sub">Graphic Designer &amp; Creative Director</div>
+  <div class="pre-sub">Graphic Designer &amp; Visual Creative</div>
 </div> -->
 
 <!-- CURSOR SPOTLIGHT -->
@@ -2846,7 +2724,7 @@ footer {
       <span class="hero-quote-inner">"Design is how it feels, not just how it looks."</span>
     </div>
     <p class="hero-sub">
-      Graphic Designer &amp; Creative Director based in Kandy, Sri Lanka. Specialising in brand identity, digital content, and visual storytelling that makes businesses unforgettable.
+      Graphic Designer &amp; Visual Creative based in Kandy, Sri Lanka. Specialising in brand identity, social media, print and digital content that makes businesses unforgettable.
     </p>
     <a href="#portfolio" class="hero-cta ripple-wrap">Explore Work</a>
 
@@ -2860,12 +2738,12 @@ footer {
     <h2 class="about-title">Hi, I'm <em>Pubudu</em><br>Graphic<br>Designer</h2>
     <div class="about-body">
       <p>I'm Pubudu Senavirathne, a dedicated Quantity Surveyor turned creative professional with a passion for design and storytelling. I hold a BSc (Hons) in Quantity Surveying from De Montfort University, graduating with Second Class Upper Honours. After gaining experience in the construction industry, I transitioned into my true passion—Graphic Design and Content Creation.</p>
-      <p>Currently, I work with First Team Group, a diverse conglomerate with ventures in Real Estate, Construction, Tourism, Hospitality, Advertising, and Software Development. In my role as a Graphic Designer and Multimedia Specialist, I bring ideas to life through impactful visuals and engaging content. I'm committed to growing within this dynamic group while continuing to blend creativity with strategy.</p>
+      <p>Currently, I work with First Team Group, a diverse conglomerate with ventures in Real Estate, Construction, Tourism, Hospitality, Advertising, and Software Development. In my role as a Graphic Designer and Social Media Coordinator across six sub-brands, I bring ideas to life through impactful visuals and engaging content. I'm committed to growing within this dynamic group while continuing to blend creativity with strategy.</p>
     </div>
     <div class="about-signature">
       <img src="web portfolio/sign.png" alt="Signature"/>
     </div>
-    <a href="https://drive.google.com/file/d/1_2yNuokm-krfoIM8BMd3vj7wqfXDjoOq/view?usp=sharing" class="resume-dl-btn" download>
+    <a href="https://drive.google.com/file/d/1fF825TT1jYMO8XFWEMms06wnM9zJQvah/view?usp=sharing" class="resume-dl-btn" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
       Download Resume
     </a>
@@ -2965,7 +2843,7 @@ footer {
       <div class="skill-track"><div class="skill-bar" data-w="70"></div></div>
     </div>
     <div class="skill-row">
-      <div class="skill-top"><span class="skill-name">Figma</span><span class="skill-pct">0%</span></div>
+      <div class="skill-top"><span class="skill-name">After Effects</span><span class="skill-pct">0%</span></div>
       <div class="skill-track"><div class="skill-bar" data-w="70"></div></div>
     </div>
     <div class="skill-row">
@@ -2978,7 +2856,7 @@ footer {
     <div class="skills-section-label">Journey</div>
     <div class="timeline-item">
       <div class="tl-year">25</div>
-      <div><div class="tl-title">Graphic Designer &amp; Multi-media</div><div class="tl-sub">First Team Group PVT (Ltd) — Present<br>Real Estate · Hospitality · Software · Advertising</div></div>
+      <div><div class="tl-title">Graphic Designer &amp; Social Media Coordinator</div><div class="tl-sub">First Team Group (6 sub-brands) — Present<br>Real Estate · Hospitality · Advertising</div></div>
     </div>
     <div class="timeline-item">
       <div class="tl-year">24</div>
@@ -3017,49 +2895,66 @@ footer {
     <div class="resume-bg-text">Career</div>
     <div class="resume-label">Work Experience</div>
     <div class="job">
-      <div class="job-title">Graphic Designer &amp; Multi-media</div>
-      <div class="job-co">First Team Group PVT (Ltd)</div>
-      <div class="job-period">2025 – Present</div>
-      <div class="job-desc">Working across Real Estate, Hospitality, Software, and Advertising. Responsible for branding, digital marketing, social media, videography, photography, UI design, and print design.</div>
+      <div class="job-title">Graphic Designer &amp; Social Media Coordinator</div>
+      <div class="job-co">First Team Group (6 sub-brands)</div>
+      <div class="job-period">2025 Jun – Present</div>
+      <div class="job-desc">Visual identity and social media for The Hills, Propertyshop, Saleme.lk, Bherunda Mount Resort and Bellwood Mount Resort. Posts, reels, Meta ad campaigns, print, brand identity, photography and drone videography.</div>
     </div>
     <div class="job">
       <div class="job-title">Graphic Designer</div>
-      <div class="job-co">Yandex Designs PVT (Ltd)</div>
-      <div class="job-period">2024 Jul – 2025 Apr</div>
-      <div class="job-desc">Digital content, UI designs, vector illustrations, digital advertising, and artwork preparation for print production.</div>
+      <div class="job-co">Indrani Printers, Rikillagaskada</div>
+      <div class="job-period">2025 Apr – 2025 Jun</div>
+      <div class="job-desc">Leaflets, banners, flex boards and handbills. Managed the print workflow from design to press-ready files.</div>
     </div>
     <div class="job">
-      <div class="job-title">Quantity Surveyor / Technical Officer</div>
-      <div class="job-co">ASB Construction (PVT) Ltd</div>
+      <div class="job-title">Graphic Designer</div>
+      <div class="job-co">Yandex Design (Pvt) Ltd — Apparel Industry</div>
+      <div class="job-period">2024 Jul – 2025 Mar</div>
+      <div class="job-desc">Sublimation designs for apparel, social media and digital marketing content, working with production teams on print requirements.</div>
+    </div>
+    <div class="job">
+      <div class="job-title">Technical Officer / Quantity Surveyor</div>
+      <div class="job-co">ASB Construction (Pvt) Ltd</div>
       <div class="job-period">2020 Sep – 2022 Nov</div>
-      <div class="job-desc">North Pathadumbara Integrated Water Supply Project — 1,300M LKR, Northern Kandy District.</div>
+      <div class="job-desc">North Pathadumbara Water Supply Project — Rs. 1,300M, Exim Bank of China funded. 57 km of pipelines, 4 service reservoirs.</div>
+    </div>
+    <div class="job">
+      <div class="job-title">Assistant Quantity Surveyor (Trainee)</div>
+      <div class="job-co">W.M.B. Construction &amp; Transport, Galgamuwa</div>
+      <div class="job-period">2018 Aug – 2019 Feb</div>
     </div>
   </div>
   <div class="resume-right reveal" style="transition-delay:.15s">
     <div class="resume-label" style="color:var(--red)">Education</div>
     <div class="edu-item">
-      <div class="edu-year">2024</div>
-      <div class="edu-title">BSc.(Hons) Quantity Surveying — 2nd Class Upper</div>
+      <div class="edu-year">2025</div>
+      <div class="edu-title">Diploma in Digital Marketing</div>
+      <div class="edu-place">SLIM (Sri Lanka Institute of Marketing) — Present</div>
+    </div>
+    <div class="edu-item">
+      <div class="edu-year">2023</div>
+      <div class="edu-title">BSc. Quantity Surveying — 2nd Class Upper Honours</div>
       <div class="edu-place">De Montfort University</div>
-      <div class="edu-desc">Contract &amp; Law, Technological Innovation, Dissertation, Integrated Project, QS Practice.</div>
     </div>
     <div class="edu-item">
-      <div class="edu-year">2019</div>
+      <div class="edu-year">2020</div>
       <div class="edu-title">Diploma in QS — NVQ Level 5</div>
-      <div class="edu-place">Technical College, Kandy</div>
-      <div class="edu-desc">Measurements, Contract Administration, Estimating &amp; Tendering, Construction Technology.</div>
+      <div class="edu-place">DTET</div>
     </div>
     <div class="edu-item">
-      <div class="edu-year">2018</div>
-      <div class="edu-title">Certificate in QS — NVQ Level 4</div>
-      <div class="edu-place">Technical College, Kandy</div>
-      <div class="edu-desc">Measurements, Estimating &amp; Costing, Interim Valuation, Construction Contracts.</div>
+      <div class="edu-year">2017</div>
+      <div class="edu-title">G.C.E. Advanced Level</div>
+      <div class="edu-place">Sri Chandananda Buddhist College</div>
     </div>
     <div class="cert-row">
-      <span class="cert-pill">Google Analytics</span>
-      <span class="cert-pill">Meta Ads</span>
-      <span class="cert-pill">Digital Marketing</span>
-      <span class="cert-pill">Figma</span>
+      <span class="cert-pill">Google Ads Search</span>
+      <span class="cert-pill">Google Ads Display</span>
+      <span class="cert-pill">Google Ads Creative</span>
+      <span class="cert-pill">Google Ads Video</span>
+      <span class="cert-pill">Planswift</span>
+      <span class="cert-pill">CubiCost</span>
+      <span class="cert-pill">Variation &amp; Project Cost Control</span>
+      <span class="cert-pill">Tendering &amp; Estimating</span>
     </div>
   </div>
 </section>
@@ -3098,37 +2993,6 @@ footer {
       <div class="svc-icon"><svg viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
       <div class="svc-title">Digital Marketing</div>
       <div class="svc-desc">SEO, ads, and marketing strategies that boost your business with measurable results.</div>
-    </div>
-  </div>
-
-  <!-- Brandygen Agency Banner -->
-  <div class="brandygen-banner">
-    <div class="brandygen-left">
-      <div class="brandygen-logo-wrap">
-        <img class="brandygen-logo-img" src="web portfolio/brandygen logo.png" alt="Brandygen"/>
-      </div>
-      <div class="brandygen-divider"></div>
-      <div class="brandygen-meta">
-        <div class="brandygen-role">Founder &amp; Creative Director</div>
-        <div class="brandygen-name"><span>Brandy</span>gen Digital Agency</div>
-        <a class="brandygen-link" href="https://brandygen.com" target="_blank" rel="noopener">
-          Visit Agency
-          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </div>
-    </div>
-    <div class="brandygen-right">
-      <div class="brandygen-stat">
-        <div class="brandygen-stat-num"><span>20</span>25</div>
-        <div class="brandygen-stat-label">Est. Year</div>
-      </div>
-      <div class="brandygen-stat">
-        <div class="brandygen-stat-num"><span>Sri </span>LK</div>
-        <div class="brandygen-stat-label">Based In</div>
-      </div>
-      <div class="brandygen-tagline">
-        All freelance &amp; client work is delivered under the Brandygen brand — strategy, design &amp; digital, unified.
-      </div>
     </div>
   </div>
 
@@ -3245,11 +3109,11 @@ footer {
     </div>
     <div class="ci-item">
       <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.86a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-      <div><div class="ci-label">Phone</div><div class="ci-value">+94 72 731 5430</div></div>
+      <div><div class="ci-label">Phone</div><div class="ci-value">+94 72 731 5430<br>+94 77 894 0750</div></div>
     </div>
     <div class="ci-item">
       <div class="ci-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-      <div><div class="ci-label">Email</div><div class="ci-value"><a href="mailto:pubudu@brandygen.com">pubudu@brandygen.com</a></div></div>
+      <div><div class="ci-label">Email</div><div class="ci-value"><a href="mailto:pubudupankaja.1997@gmail.com">pubudupankaja.1997@gmail.com</a></div></div>
     </div>
   </div>
   <div class="contact-right reveal" style="transition-delay:.15s">
@@ -3267,7 +3131,7 @@ footer {
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-cta">Have a Question? <a href="https://wa.me/94727315430" target="_blank">Click Here</a> or call +94 72 731 5430</div>
+  <div class="footer-cta">Have a Question? <a href="https://wa.me/94727315430" target="_blank">Click Here</a> or call +94 72 731 5430 / +94 77 894 0750</div>
 
   <div class="footer-socials">
     <!-- Facebook -->
@@ -3279,7 +3143,7 @@ footer {
       <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
     </a>
     <!-- LinkedIn -->
-    <a class="footer-social-btn fs-linkedin" href="#" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+    <a class="footer-social-btn fs-linkedin" href="https://www.linkedin.com/in/pubudu-senavirathne" target="_blank" aria-label="LinkedIn" title="LinkedIn">
       <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
     </a>
     <!-- Instagram -->
